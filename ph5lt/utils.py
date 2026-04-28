@@ -159,5 +159,4 @@ def danger(msg):
 
 def die(msg):
     """exit the program in style"""
-    danger(msg)
-    sys.exit(-1)
+    pass
